@@ -1,0 +1,101 @@
+question_id,question,reference_answer,category
+Q001,What is the capital of Australia?,Canberra.,General Knowledge
+Q002,What is the capital of Canada?,Ottawa.,General Knowledge
+Q003,What is the largest ocean on Earth?,The Pacific Ocean.,General Knowledge
+Q004,How many continents are commonly recognized?,Seven.,General Knowledge
+Q005,What language is primarily used for code in Python?,Python source code.,General Knowledge
+Q006,Which planet is known as the Red Planet?,Mars.,General Knowledge
+Q007,What is the largest mammal?,The blue whale.,General Knowledge
+Q008,Who wrote Romeo and Juliet?,William Shakespeare.,General Knowledge
+Q009,What gas do plants absorb from the atmosphere?,Carbon dioxide.,General Knowledge
+Q010,How many days are in a leap year?,366.,General Knowledge
+Q011,What is the currency of Japan?,The Japanese yen.,General Knowledge
+Q012,Which organ pumps blood around the body?,The heart.,General Knowledge
+Q013,What is the freezing point of water at standard pressure?,0 degrees Celsius.,General Knowledge
+Q014,Which continent contains Egypt?,Africa.,General Knowledge
+Q015,What is H2O commonly called?,Water.,General Knowledge
+Q016,Which instrument measures temperature?,A thermometer.,General Knowledge
+Q017,What is the main language spoken in Brazil?,Portuguese.,General Knowledge
+Q018,Which force attracts objects toward Earth?,Gravity.,General Knowledge
+Q019,How many hours are in a day?,24.,General Knowledge
+Q020,What is the closest star to Earth?,The Sun.,General Knowledge
+Q021,What is 12 times 8?,96.,Mathematics
+Q022,What is 15 percent of 200?,30.,Mathematics
+Q023,What is the square root of 144?,12.,Mathematics
+Q024,What is 2 raised to the power of 5?,32.,Mathematics
+Q025,What is the sum of the angles in a triangle?,180 degrees.,Mathematics
+Q026,What is a prime number?,A positive integer greater than 1 with exactly two positive divisors.,Mathematics
+Q027,What is 100 divided by 4?,25.,Mathematics
+Q028,What is 7 squared?,49.,Mathematics
+Q029,What is the area of a rectangle with sides 5 and 8?,40 square units.,Mathematics
+Q030,What is the perimeter of a square with side length 6?,24 units.,Mathematics
+Q031,What is 3.5 plus 2.5?,6.,Mathematics
+Q032,What is the reciprocal of 4?,1/4.,Mathematics
+Q033,"What is the median of 1, 3, 5, 7, 9?",5.,Mathematics
+Q034,"What is the mean of 2, 4, 6?",4.,Mathematics
+Q035,What is 25 percent as a decimal?,0.25.,Mathematics
+Q036,What is the volume of a cube with side length 3?,27 cubic units.,Mathematics
+Q037,What is 81 divided by 9?,9.,Mathematics
+Q038,What is an even number?,An integer divisible by 2.,Mathematics
+Q039,What is the value of pi to two decimal places?,3.14.,Mathematics
+Q040,What is 10 factorial?,3628800.,Mathematics
+Q041,What is Python?,"A high-level, general-purpose programming language.",Programming
+Q042,What does SQL stand for?,Structured Query Language.,Programming
+Q043,What is a variable in programming?,A named storage location for a value.,Programming
+Q044,What is a loop?,A control structure that repeats a block of code.,Programming
+Q045,What is a function?,A reusable named block of code.,Programming
+Q046,What is a list in Python?,"An ordered, mutable collection.",Programming
+Q047,What does HTML stand for?,HyperText Markup Language.,Programming
+Q048,What is CSS used for?,Styling and layout of web pages.,Programming
+Q049,What is Git?,A distributed version control system.,Programming
+Q050,What is an API?,An interface that allows software components to communicate.,Programming
+Q051,What is a syntax error?,An error caused by invalid source-code grammar.,Programming
+Q052,What is an infinite loop?,A loop that does not terminate without external interruption.,Programming
+Q053,What is a dictionary in Python?,A collection of key-value pairs.,Programming
+Q054,What is debugging?,Finding and removing defects from software.,Programming
+Q055,What is JSON?,A lightweight text format for structured data.,Programming
+Q056,What is a Boolean?,A value that is True or False.,Programming
+Q057,What is an exception?,An event that interrupts normal program execution.,Programming
+Q058,What does a return statement do?,Returns a value from a function.,Programming
+Q059,What is object-oriented programming?,A paradigm based on objects containing data and behavior.,Programming
+Q060,What is an INNER JOIN?,A SQL join that returns rows with matching values in both tables.,Programming
+Q061,What is photosynthesis?,The process plants use to convert light energy into chemical energy.,Science
+Q062,What is Newton's first law?,An object remains at rest or in uniform motion unless acted on by a net force.,Science
+Q063,What is DNA?,The molecule that carries genetic instructions.,Science
+Q064,What is evaporation?,The change of a liquid into vapor.,Science
+Q065,What is an atom?,The smallest unit of an element that retains its chemical properties.,Science
+Q066,What gas makes up most of Earth's atmosphere?,Nitrogen.,Science
+Q067,What is speed?,Distance traveled per unit of time.,Science
+Q068,What is a chemical reaction?,A process that rearranges atoms into different substances.,Science
+Q069,What is the pH scale used for?,Indicating acidity or alkalinity.,Science
+Q070,What is mitosis?,A process of cell division producing genetically similar cells.,Science
+Q071,What is an ecosystem?,A community of organisms interacting with its environment.,Science
+Q072,What is the center of an atom called?,The nucleus.,Science
+Q073,What is a conductor?,A material that allows electric current or heat to flow readily.,Science
+Q074,What is kinetic energy?,Energy due to motion.,Science
+Q075,What is the boiling point of water at standard pressure?,100 degrees Celsius.,Science
+Q076,What is a renewable resource?,A resource that can replenish on a human timescale.,Science
+Q077,What is the periodic table?,A table organizing elements by atomic number and properties.,Science
+Q078,What is a cell?,The basic structural and functional unit of living organisms.,Science
+Q079,What is momentum?,The product of mass and velocity.,Science
+Q080,What is an acid?,A substance that donates protons or increases hydrogen ion concentration.,Science
+Q081,What is supervised learning?,Learning from labeled examples to predict outcomes.,Data Science
+Q082,What is overfitting?,When a model fits training data too closely and generalizes poorly.,Data Science
+Q083,What is a training dataset?,Data used to fit a machine learning model.,Data Science
+Q084,What is a test dataset?,Data held out to evaluate model performance.,Data Science
+Q085,What is classification?,Predicting a categorical label.,Data Science
+Q086,What is regression?,Predicting a continuous numerical value.,Data Science
+Q087,What is a missing value?,An absent or unrecorded observation.,Data Science
+Q088,What is a feature?,An input variable used by a model.,Data Science
+Q089,What is a label?,The target value associated with an observation.,Data Science
+Q090,What is accuracy?,The fraction of predictions that are correct.,Data Science
+Q091,What is data normalization?,Rescaling values into a comparable range.,Data Science
+Q092,What is cross-validation?,Repeatedly splitting data into training and validation folds.,Data Science
+Q093,What is a data outlier?,An observation that differs unusually from other observations.,Data Science
+Q094,What is clustering?,Grouping similar observations without predefined labels.,Data Science
+Q095,What is precision?,The fraction of positive predictions that are correct.,Data Science
+Q096,What is recall?,The fraction of actual positives that are found.,Data Science
+Q097,What is a confusion matrix?,A table comparing predicted and actual classes.,Data Science
+Q098,What is a decision tree?,A model that makes predictions through branching rules.,Data Science
+Q099,What is a histogram?,A chart showing frequencies in data bins.,Data Science
+Q100,What is feature engineering?,Creating or transforming inputs to improve model performance.,Data Science

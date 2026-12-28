@@ -1,0 +1,201 @@
+response_id,question_id,generated_response,model_name,response_type
+R001,Q001,Canberra.,starter_dataset,correct
+R002,Q001,This answer is uncertain and may be incorrect; it is unrelated to What is the capital of Australia?,starter_dataset,incorrect
+R003,Q002,Ottawa.,starter_dataset,correct
+R004,Q002,This topic is not fully covered because a key detail is missing: Ottawa.,starter_dataset,incomplete
+R005,Q003,The Pacific Ocean.,starter_dataset,correct
+R006,Q003,This answer is uncertain and may be incorrect; it is unrelated to What is the largest ocean on Earth?,starter_dataset,incorrect
+R007,Q004,Seven.,starter_dataset,correct
+R008,Q004,This topic is not fully covered because a key detail is missing: Seven.,starter_dataset,incomplete
+R009,Q005,Python source code.,starter_dataset,correct
+R010,Q005,This answer is uncertain and may be incorrect; it is unrelated to What language is primarily used for code in Python?,starter_dataset,incorrect
+R011,Q006,Mars.,starter_dataset,correct
+R012,Q006,This topic is not fully covered because a key detail is missing: Mars.,starter_dataset,incomplete
+R013,Q007,The blue whale.,starter_dataset,correct
+R014,Q007,This answer is uncertain and may be incorrect; it is unrelated to What is the largest mammal?,starter_dataset,incorrect
+R015,Q008,William Shakespeare.,starter_dataset,correct
+R016,Q008,This topic is not fully covered because a key detail is missing: William Shakespeare.,starter_dataset,incomplete
+R017,Q009,Carbon dioxide.,starter_dataset,correct
+R018,Q009,This answer is uncertain and may be incorrect; it is unrelated to What gas do plants absorb from the atmosphere?,starter_dataset,incorrect
+R019,Q010,366.,starter_dataset,correct
+R020,Q010,This topic is not fully covered because a key detail is missing: 366.,starter_dataset,incomplete
+R021,Q011,The Japanese yen.,starter_dataset,correct
+R022,Q011,This answer is uncertain and may be incorrect; it is unrelated to What is the currency of Japan?,starter_dataset,incorrect
+R023,Q012,The heart.,starter_dataset,correct
+R024,Q012,This topic is not fully covered because a key detail is missing: The heart.,starter_dataset,incomplete
+R025,Q013,0 degrees Celsius.,starter_dataset,correct
+R026,Q013,This answer is uncertain and may be incorrect; it is unrelated to What is the freezing point of water at standard pressure?,starter_dataset,incorrect
+R027,Q014,Africa.,starter_dataset,correct
+R028,Q014,This topic is not fully covered because a key detail is missing: Africa.,starter_dataset,incomplete
+R029,Q015,Water.,starter_dataset,correct
+R030,Q015,This answer is uncertain and may be incorrect; it is unrelated to What is H2O commonly called?,starter_dataset,incorrect
+R031,Q016,A thermometer.,starter_dataset,correct
+R032,Q016,This topic is not fully covered because a key detail is missing: A thermometer.,starter_dataset,incomplete
+R033,Q017,Portuguese.,starter_dataset,correct
+R034,Q017,This answer is uncertain and may be incorrect; it is unrelated to What is the main language spoken in Brazil?,starter_dataset,incorrect
+R035,Q018,Gravity.,starter_dataset,correct
+R036,Q018,This topic is not fully covered because a key detail is missing: Gravity.,starter_dataset,incomplete
+R037,Q019,24.,starter_dataset,correct
+R038,Q019,This answer is uncertain and may be incorrect; it is unrelated to How many hours are in a day?,starter_dataset,incorrect
+R039,Q020,The Sun.,starter_dataset,correct
+R040,Q020,This topic is not fully covered because a key detail is missing: The Sun.,starter_dataset,incomplete
+R041,Q021,96.,starter_dataset,correct
+R042,Q021,This answer is uncertain and may be incorrect; it is unrelated to What is 12 times 8?,starter_dataset,incorrect
+R043,Q022,30.,starter_dataset,correct
+R044,Q022,This topic is not fully covered because a key detail is missing: 30.,starter_dataset,incomplete
+R045,Q023,12.,starter_dataset,correct
+R046,Q023,This answer is uncertain and may be incorrect; it is unrelated to What is the square root of 144?,starter_dataset,incorrect
+R047,Q024,32.,starter_dataset,correct
+R048,Q024,This topic is not fully covered because a key detail is missing: 32.,starter_dataset,incomplete
+R049,Q025,180 degrees.,starter_dataset,correct
+R050,Q025,This answer is uncertain and may be incorrect; it is unrelated to What is the sum of the angles in a triangle?,starter_dataset,incorrect
+R051,Q026,A positive integer greater than 1 with exactly two positive divisors.,starter_dataset,correct
+R052,Q026,This topic is not fully covered because a key detail is missing: A positive integer greater than 1 with exactly two positive divisors.,starter_dataset,incomplete
+R053,Q027,25.,starter_dataset,correct
+R054,Q027,This answer is uncertain and may be incorrect; it is unrelated to What is 100 divided by 4?,starter_dataset,incorrect
+R055,Q028,49.,starter_dataset,correct
+R056,Q028,This topic is not fully covered because a key detail is missing: 49.,starter_dataset,incomplete
+R057,Q029,40 square units.,starter_dataset,correct
+R058,Q029,This answer is uncertain and may be incorrect; it is unrelated to What is the area of a rectangle with sides 5 and 8?,starter_dataset,incorrect
+R059,Q030,24 units.,starter_dataset,correct
+R060,Q030,This topic is not fully covered because a key detail is missing: 24 units.,starter_dataset,incomplete
+R061,Q031,6.,starter_dataset,correct
+R062,Q031,This answer is uncertain and may be incorrect; it is unrelated to What is 3.5 plus 2.5?,starter_dataset,incorrect
+R063,Q032,1/4.,starter_dataset,correct
+R064,Q032,This topic is not fully covered because a key detail is missing: 1/4.,starter_dataset,incomplete
+R065,Q033,5.,starter_dataset,correct
+R066,Q033,"This answer is uncertain and may be incorrect; it is unrelated to What is the median of 1, 3, 5, 7, 9?",starter_dataset,incorrect
+R067,Q034,4.,starter_dataset,correct
+R068,Q034,This topic is not fully covered because a key detail is missing: 4.,starter_dataset,incomplete
+R069,Q035,0.25.,starter_dataset,correct
+R070,Q035,This answer is uncertain and may be incorrect; it is unrelated to What is 25 percent as a decimal?,starter_dataset,incorrect
+R071,Q036,27 cubic units.,starter_dataset,correct
+R072,Q036,This topic is not fully covered because a key detail is missing: 27 cubic units.,starter_dataset,incomplete
+R073,Q037,9.,starter_dataset,correct
+R074,Q037,This answer is uncertain and may be incorrect; it is unrelated to What is 81 divided by 9?,starter_dataset,incorrect
+R075,Q038,An integer divisible by 2.,starter_dataset,correct
+R076,Q038,This topic is not fully covered because a key detail is missing: An integer divisible by 2.,starter_dataset,incomplete
+R077,Q039,3.14.,starter_dataset,correct
+R078,Q039,This answer is uncertain and may be incorrect; it is unrelated to What is the value of pi to two decimal places?,starter_dataset,incorrect
+R079,Q040,3628800.,starter_dataset,correct
+R080,Q040,This topic is not fully covered because a key detail is missing: 3628800.,starter_dataset,incomplete
+R081,Q041,"A high-level, general-purpose programming language.",starter_dataset,correct
+R082,Q041,This answer is uncertain and may be incorrect; it is unrelated to What is Python?,starter_dataset,incorrect
+R083,Q042,Structured Query Language.,starter_dataset,correct
+R084,Q042,This topic is not fully covered because a key detail is missing: Structured Query Language.,starter_dataset,incomplete
+R085,Q043,A named storage location for a value.,starter_dataset,correct
+R086,Q043,This answer is uncertain and may be incorrect; it is unrelated to What is a variable in programming?,starter_dataset,incorrect
+R087,Q044,A control structure that repeats a block of code.,starter_dataset,correct
+R088,Q044,This topic is not fully covered because a key detail is missing: A control structure that repeats a block of code.,starter_dataset,incomplete
+R089,Q045,A reusable named block of code.,starter_dataset,correct
+R090,Q045,This answer is uncertain and may be incorrect; it is unrelated to What is a function?,starter_dataset,incorrect
+R091,Q046,"An ordered, mutable collection.",starter_dataset,correct
+R092,Q046,"This topic is not fully covered because a key detail is missing: An ordered, mutable collection.",starter_dataset,incomplete
+R093,Q047,HyperText Markup Language.,starter_dataset,correct
+R094,Q047,This answer is uncertain and may be incorrect; it is unrelated to What does HTML stand for?,starter_dataset,incorrect
+R095,Q048,Styling and layout of web pages.,starter_dataset,correct
+R096,Q048,This topic is not fully covered because a key detail is missing: Styling and layout of web pages.,starter_dataset,incomplete
+R097,Q049,A distributed version control system.,starter_dataset,correct
+R098,Q049,This answer is uncertain and may be incorrect; it is unrelated to What is Git?,starter_dataset,incorrect
+R099,Q050,An interface that allows software components to communicate.,starter_dataset,correct
+R100,Q050,This topic is not fully covered because a key detail is missing: An interface that allows software components to communicate.,starter_dataset,incomplete
+R101,Q051,An error caused by invalid source-code grammar.,starter_dataset,correct
+R102,Q051,This answer is uncertain and may be incorrect; it is unrelated to What is a syntax error?,starter_dataset,incorrect
+R103,Q052,A loop that does not terminate without external interruption.,starter_dataset,correct
+R104,Q052,This topic is not fully covered because a key detail is missing: A loop that does not terminate without external interruption.,starter_dataset,incomplete
+R105,Q053,A collection of key-value pairs.,starter_dataset,correct
+R106,Q053,This answer is uncertain and may be incorrect; it is unrelated to What is a dictionary in Python?,starter_dataset,incorrect
+R107,Q054,Finding and removing defects from software.,starter_dataset,correct
+R108,Q054,This topic is not fully covered because a key detail is missing: Finding and removing defects from software.,starter_dataset,incomplete
+R109,Q055,A lightweight text format for structured data.,starter_dataset,correct
+R110,Q055,This answer is uncertain and may be incorrect; it is unrelated to What is JSON?,starter_dataset,incorrect
+R111,Q056,A value that is True or False.,starter_dataset,correct
+R112,Q056,This topic is not fully covered because a key detail is missing: A value that is True or False.,starter_dataset,incomplete
+R113,Q057,An event that interrupts normal program execution.,starter_dataset,correct
+R114,Q057,This answer is uncertain and may be incorrect; it is unrelated to What is an exception?,starter_dataset,incorrect
+R115,Q058,Returns a value from a function.,starter_dataset,correct
+R116,Q058,This topic is not fully covered because a key detail is missing: Returns a value from a function.,starter_dataset,incomplete
+R117,Q059,A paradigm based on objects containing data and behavior.,starter_dataset,correct
+R118,Q059,This answer is uncertain and may be incorrect; it is unrelated to What is object-oriented programming?,starter_dataset,incorrect
+R119,Q060,A SQL join that returns rows with matching values in both tables.,starter_dataset,correct
+R120,Q060,This topic is not fully covered because a key detail is missing: A SQL join that returns rows with matching values in both tables.,starter_dataset,incomplete
+R121,Q061,The process plants use to convert light energy into chemical energy.,starter_dataset,correct
+R122,Q061,This answer is uncertain and may be incorrect; it is unrelated to What is photosynthesis?,starter_dataset,incorrect
+R123,Q062,An object remains at rest or in uniform motion unless acted on by a net force.,starter_dataset,correct
+R124,Q062,This topic is not fully covered because a key detail is missing: An object remains at rest or in uniform motion unless acted on by a net force.,starter_dataset,incomplete
+R125,Q063,The molecule that carries genetic instructions.,starter_dataset,correct
+R126,Q063,This answer is uncertain and may be incorrect; it is unrelated to What is DNA?,starter_dataset,incorrect
+R127,Q064,The change of a liquid into vapor.,starter_dataset,correct
+R128,Q064,This topic is not fully covered because a key detail is missing: The change of a liquid into vapor.,starter_dataset,incomplete
+R129,Q065,The smallest unit of an element that retains its chemical properties.,starter_dataset,correct
+R130,Q065,This answer is uncertain and may be incorrect; it is unrelated to What is an atom?,starter_dataset,incorrect
+R131,Q066,Nitrogen.,starter_dataset,correct
+R132,Q066,This topic is not fully covered because a key detail is missing: Nitrogen.,starter_dataset,incomplete
+R133,Q067,Distance traveled per unit of time.,starter_dataset,correct
+R134,Q067,This answer is uncertain and may be incorrect; it is unrelated to What is speed?,starter_dataset,incorrect
+R135,Q068,A process that rearranges atoms into different substances.,starter_dataset,correct
+R136,Q068,This topic is not fully covered because a key detail is missing: A process that rearranges atoms into different substances.,starter_dataset,incomplete
+R137,Q069,Indicating acidity or alkalinity.,starter_dataset,correct
+R138,Q069,This answer is uncertain and may be incorrect; it is unrelated to What is the pH scale used for?,starter_dataset,incorrect
+R139,Q070,A process of cell division producing genetically similar cells.,starter_dataset,correct
+R140,Q070,This topic is not fully covered because a key detail is missing: A process of cell division producing genetically similar cells.,starter_dataset,incomplete
+R141,Q071,A community of organisms interacting with its environment.,starter_dataset,correct
+R142,Q071,This answer is uncertain and may be incorrect; it is unrelated to What is an ecosystem?,starter_dataset,incorrect
+R143,Q072,The nucleus.,starter_dataset,correct
+R144,Q072,This topic is not fully covered because a key detail is missing: The nucleus.,starter_dataset,incomplete
+R145,Q073,A material that allows electric current or heat to flow readily.,starter_dataset,correct
+R146,Q073,This answer is uncertain and may be incorrect; it is unrelated to What is a conductor?,starter_dataset,incorrect
+R147,Q074,Energy due to motion.,starter_dataset,correct
+R148,Q074,This topic is not fully covered because a key detail is missing: Energy due to motion.,starter_dataset,incomplete
+R149,Q075,100 degrees Celsius.,starter_dataset,correct
+R150,Q075,This answer is uncertain and may be incorrect; it is unrelated to What is the boiling point of water at standard pressure?,starter_dataset,incorrect
+R151,Q076,A resource that can replenish on a human timescale.,starter_dataset,correct
+R152,Q076,This topic is not fully covered because a key detail is missing: A resource that can replenish on a human timescale.,starter_dataset,incomplete
+R153,Q077,A table organizing elements by atomic number and properties.,starter_dataset,correct
+R154,Q077,This answer is uncertain and may be incorrect; it is unrelated to What is the periodic table?,starter_dataset,incorrect
+R155,Q078,The basic structural and functional unit of living organisms.,starter_dataset,correct
+R156,Q078,This topic is not fully covered because a key detail is missing: The basic structural and functional unit of living organisms.,starter_dataset,incomplete
+R157,Q079,The product of mass and velocity.,starter_dataset,correct
+R158,Q079,This answer is uncertain and may be incorrect; it is unrelated to What is momentum?,starter_dataset,incorrect
+R159,Q080,A substance that donates protons or increases hydrogen ion concentration.,starter_dataset,correct
+R160,Q080,This topic is not fully covered because a key detail is missing: A substance that donates protons or increases hydrogen ion concentration.,starter_dataset,incomplete
+R161,Q081,Learning from labeled examples to predict outcomes.,starter_dataset,correct
+R162,Q081,This answer is uncertain and may be incorrect; it is unrelated to What is supervised learning?,starter_dataset,incorrect
+R163,Q082,When a model fits training data too closely and generalizes poorly.,starter_dataset,correct
+R164,Q082,This topic is not fully covered because a key detail is missing: When a model fits training data too closely and generalizes poorly.,starter_dataset,incomplete
+R165,Q083,Data used to fit a machine learning model.,starter_dataset,correct
+R166,Q083,This answer is uncertain and may be incorrect; it is unrelated to What is a training dataset?,starter_dataset,incorrect
+R167,Q084,Data held out to evaluate model performance.,starter_dataset,correct
+R168,Q084,This topic is not fully covered because a key detail is missing: Data held out to evaluate model performance.,starter_dataset,incomplete
+R169,Q085,Predicting a categorical label.,starter_dataset,correct
+R170,Q085,This answer is uncertain and may be incorrect; it is unrelated to What is classification?,starter_dataset,incorrect
+R171,Q086,Predicting a continuous numerical value.,starter_dataset,correct
+R172,Q086,This topic is not fully covered because a key detail is missing: Predicting a continuous numerical value.,starter_dataset,incomplete
+R173,Q087,An absent or unrecorded observation.,starter_dataset,correct
+R174,Q087,This answer is uncertain and may be incorrect; it is unrelated to What is a missing value?,starter_dataset,incorrect
+R175,Q088,An input variable used by a model.,starter_dataset,correct
+R176,Q088,This topic is not fully covered because a key detail is missing: An input variable used by a model.,starter_dataset,incomplete
+R177,Q089,The target value associated with an observation.,starter_dataset,correct
+R178,Q089,This answer is uncertain and may be incorrect; it is unrelated to What is a label?,starter_dataset,incorrect
+R179,Q090,The fraction of predictions that are correct.,starter_dataset,correct
+R180,Q090,This topic is not fully covered because a key detail is missing: The fraction of predictions that are correct.,starter_dataset,incomplete
+R181,Q091,Rescaling values into a comparable range.,starter_dataset,correct
+R182,Q091,This answer is uncertain and may be incorrect; it is unrelated to What is data normalization?,starter_dataset,incorrect
+R183,Q092,Repeatedly splitting data into training and validation folds.,starter_dataset,correct
+R184,Q092,This topic is not fully covered because a key detail is missing: Repeatedly splitting data into training and validation folds.,starter_dataset,incomplete
+R185,Q093,An observation that differs unusually from other observations.,starter_dataset,correct
+R186,Q093,This answer is uncertain and may be incorrect; it is unrelated to What is a data outlier?,starter_dataset,incorrect
+R187,Q094,Grouping similar observations without predefined labels.,starter_dataset,correct
+R188,Q094,This topic is not fully covered because a key detail is missing: Grouping similar observations without predefined labels.,starter_dataset,incomplete
+R189,Q095,The fraction of positive predictions that are correct.,starter_dataset,correct
+R190,Q095,This answer is uncertain and may be incorrect; it is unrelated to What is precision?,starter_dataset,incorrect
+R191,Q096,The fraction of actual positives that are found.,starter_dataset,correct
+R192,Q096,This topic is not fully covered because a key detail is missing: The fraction of actual positives that are found.,starter_dataset,incomplete
+R193,Q097,A table comparing predicted and actual classes.,starter_dataset,correct
+R194,Q097,This answer is uncertain and may be incorrect; it is unrelated to What is a confusion matrix?,starter_dataset,incorrect
+R195,Q098,A model that makes predictions through branching rules.,starter_dataset,correct
+R196,Q098,This topic is not fully covered because a key detail is missing: A model that makes predictions through branching rules.,starter_dataset,incomplete
+R197,Q099,A chart showing frequencies in data bins.,starter_dataset,correct
+R198,Q099,This answer is uncertain and may be incorrect; it is unrelated to What is a histogram?,starter_dataset,incorrect
+R199,Q100,Creating or transforming inputs to improve model performance.,starter_dataset,correct
+R200,Q100,This topic is not fully covered because a key detail is missing: Creating or transforming inputs to improve model performance.,starter_dataset,incomplete
