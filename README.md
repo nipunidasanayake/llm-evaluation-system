@@ -13,6 +13,56 @@ A Streamlit application for comparing human ratings with Gemini-as-a-Judge score
 - **Statistical Analysis:** Pearson and Spearman correlations, exact and within-one-point agreement, mean absolute error, per-criterion comparisons, reviewer reliability, and disagreements.
 - **Bias Detection:** inspect response length and judge error, compare errors across labeled variants, and review scored cases.
 
+## Project architecture
+
+The application is organized as a Streamlit presentation layer, reusable evaluation and analysis modules, and a SQLite persistence layer. The starter dataset is stored as CSV, while Gemini is called by the LLM evaluation module when a reviewer runs a judge evaluation.
+
+```mermaid
+flowchart TD
+    U[Reviewer] --> UI[Streamlit application]
+
+    subgraph Pages[Streamlit pages]
+        O[Overview dashboard]
+        D[Dataset Management]
+        H[Human Evaluation]
+        J[LLM Evaluation]
+        S[Statistical Analysis]
+        B[Bias Detection]
+    end
+
+    UI --> O
+    UI --> D
+    UI --> H
+    UI --> J
+    UI --> S
+    UI --> B
+
+    CSV[Starter or imported CSV files] --> D
+    CSV -->|Initial load when database is empty| DB
+    D -->|Questions and responses| DB[(SQLite database)]
+    H -->|Reviewer scores| DB
+    J -->|Saved judge scores and explanations| DB
+    J <-->|Structured evaluation request| G[Gemini API]
+
+    DB -->|Joined questions, responses, and scores| A[Database operations]
+    A --> O
+    A --> S
+    A --> B
+
+    S --> M[Correlation, agreement, reliability, and disagreement modules]
+    B --> X[Length, confidence, and style analyses]
+```
+
+### Main components
+
+- `app.py` provides the overview dashboard and initializes the database and starter data when needed.
+- `pages/` contains the five Streamlit workflows: dataset management, human scoring, Gemini scoring, statistical analysis, and bias analysis.
+- `src/database/` defines the SQLite schema and CRUD/import helpers. Questions are linked to responses; human and Gemini evaluations are linked to responses.
+- `src/llm_evaluation/` builds the judge prompt, calls Gemini through the Google GenAI SDK, and validates structured scores.
+- `src/analysis/` calculates correlations, agreement, reviewer reliability, and disagreements; `src/bias_detection/` calculates presentation-bias comparisons.
+- `data/raw/` holds the starter CSV dataset. The SQLite database is created locally at `data/database/evaluation.db` and is excluded from Git.
+- `utils/` contains shared UI styling and general helpers; `tests/` covers calculation, database, judge, and page behavior.
+
 ## Requirements
 
 - Python 3.11 or newer
